@@ -1,0 +1,17 @@
+COMO RODAR O PROJETO (precisa de DOIS terminais)
+
+Na primeira vez:
+  npm install        (agora baixa também o react-router-dom)
+
+Terminal 1 — a API (fica rodando):
+  npm run api        -> http://localhost:3001
+
+Terminal 2 — o site:
+  npm run dev        -> http://localhost:5173
+
+Login de teste:
+  e-mail: aluno@portal.com
+  senha:  1234
+
+Observação: guardar a senha em texto no db.json é SÓ para aprender o fluxo.
+Em um sistema real, a senha nunca fica assim — ela é verificada num servidor seguro.
