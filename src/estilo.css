@@ -59,3 +59,4 @@ body{margin:0; background:var(--bg); color:var(--ink);
 .btn-sair{background:transparent; color:var(--cyan); border:1px solid var(--line);
   border-radius:8px; padding:6px 14px; cursor:pointer; font-size:13px; font-family:inherit;}
 .btn-sair:hover{border-color:var(--cyan);}
+
