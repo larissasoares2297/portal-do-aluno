@@ -3,7 +3,7 @@ import { useState } from "react";
 import { salvarSessao } from "../auth.js";
 import "../estilo.css";
 
-const API = "http://localhost:3001";
+import { API } from "../api.js";
 
 export default function Login() {
   const [email, setEmail] = useState("");

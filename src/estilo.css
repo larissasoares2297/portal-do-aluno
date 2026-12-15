@@ -60,3 +60,71 @@ body{margin:0; background:var(--bg); color:var(--ink);
   border-radius:8px; padding:6px 14px; cursor:pointer; font-size:13px; font-family:inherit;}
 .btn-sair:hover{border-color:var(--cyan);}
 
+/* ===== Resumo das redações ===== */
+.resumo {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.stat {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 16px 8px;
+  text-align: center;
+}
+
+.num {
+  display: block;
+  font-size: 28px;
+  font-weight: bold;
+  color: var(--yellow);
+}
+
+.rot {
+  display: block;
+  font-size: 14px;
+  color: var(--muted);
+}
+/* ===== Gráfico de notas ===== */
+.grafico {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 18px;
+  margin-bottom: 20px;
+}
+
+.grafico-tit {
+  font-size: 18px;
+  margin: 0 0 16px;
+  color: var(--ink);
+}
+
+.barras {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.barra {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.barra-fill {
+  height: 14px;
+  background: var(--teal);
+  border-radius: 6px;
+  max-width: 100%;
+  transition: width 0.3s ease;
+}
+
+.barra span:last-child {
+  color: var(--yellow);
+  font-weight: bold;
+  font-size: 13px;
+}

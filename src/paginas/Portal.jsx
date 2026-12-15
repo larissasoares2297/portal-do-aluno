@@ -4,8 +4,10 @@ import RedacaoCard from "../components/RedacaoCard.jsx";
 import "../estilo.css";
  import { useNavigate } from "react-router-dom";
  import { lerSessao, sair } from "../auth.js";
+ import Resumo from "../components/resumo.jsx";
+import GraficoNotas from "../components/GraficoNotas.jsx";
 
-const API = "http://localhost:3001";
+import { API } from "../api.js";
 
 export default function Portal() {
   const [redacoes, setRedacoes] = useState([]);
@@ -54,6 +56,8 @@ export default function Portal() {
 </div>
 
       <Header />
+      {!carregando && !erro && <Resumo redacoes={redacoes} />}
+{!carregando && !erro && <GraficoNotas redacoes={redacoes} />}
 
       <form className="form-nova" onSubmit={adicionar}>
         <input className="busca" value={novoTema}
